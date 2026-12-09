@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Readex Pro", sans-serif;
+  --font-body: "Tajawal", sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    direction: rtl;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Smooth widget elevation matching ambient TV dashboard aesthetics */
+.widget-tile {
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1), filter 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.widget-tile:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 22px 44px -14px rgba(15, 23, 42, 0.28);
+}
+
+.widget-tile:active {
+  transform: translateY(-1px) scale(0.992);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .widget-tile {
+    transition: none;
+  }
+  .widget-tile:hover,
+  .widget-tile:active {
+    transform: none;
+  }
+}
+
+@media print {
+  @page {
+    size: A4 landscape;
+    margin: 7mm;
+  }
+
+  body * {
+    visibility: hidden !important;
+  }
+
+  .print-comprehensive-sheet,
+  .print-comprehensive-sheet * {
+    visibility: visible !important;
+  }
+
+  .print-comprehensive-sheet {
+    position: absolute !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: 100% !important;
+    background: #ffffff !important;
+    color: #0f172a !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+    font-size: 9.5px !important;
+    line-height: 1.25 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-comprehensive-sheet table {
+    page-break-inside: avoid;
+    border-collapse: collapse !important;
+  }
+
+  .print-comprehensive-sheet th,
+  .print-comprehensive-sheet td {
+    padding: 3px 6px !important;
+  }
+}

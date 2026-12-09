@@ -1,0 +1,571 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated user profile with strict PII isolation and immutable role protection.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID."
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "minLength": 3,
+          "maxLength": 200,
+          "description": "Verified user email address."
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 150,
+          "description": "Display name of the team member."
+        },
+        "role": {
+          "type": "string",
+          "enum": ["member", "admin"],
+          "description": "Access role; self-elevation is forbidden."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when last updated."
+        }
+      },
+      "required": ["uid", "email", "displayName", "role", "createdAt", "updatedAt"]
+    },
+    "AdminMarker": {
+      "title": "AdminMarker",
+      "description": "Trusted admin role lookup document keyed by Firebase Auth UID.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "email": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "email", "createdAt"]
+    },
+    "Workspace": {
+      "title": "Workspace",
+      "description": "Hotel commercial operations workspace root document.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "initialized": {
+          "type": "boolean"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["ownerId", "name", "initialized", "createdAt", "updatedAt"]
+    },
+    "WorkspaceMember": {
+      "title": "WorkspaceMember",
+      "description": "Authorized team member entry inside a workspace.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "email": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "role": {
+          "type": "string",
+          "enum": ["owner", "reservations", "sales", "executive"]
+        },
+        "addedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "email", "role", "addedAt"]
+    },
+    "WorkspaceConfig": {
+      "title": "WorkspaceConfig",
+      "description": "System settings, staff rosters, tax rates, hotel profile, and dismissed alert IDs.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "settings": {
+          "type": "object",
+          "description": "SystemSettings configuration map."
+        },
+        "dismissedAlertIds": {
+          "type": "array",
+          "description": "Bounded list of dismissed alert identifiers."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["ownerId", "settings", "dismissedAlertIds", "createdAt", "updatedAt"]
+    },
+    "Opportunity": {
+      "title": "Opportunity",
+      "description": "Commercial booking, suite, meeting hall, or package opportunity with financials and follow-ups.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "category": {
+          "type": "string",
+          "enum": ["Rooms", "Suites", "Meetings & Events", "Packages / Groups"]
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "Pending",
+            "Quoted",
+            "Follow-Up Needed",
+            "Sent to Sales",
+            "Awaiting Arrival",
+            "Confirmed",
+            "Lost",
+            "Cancelled"
+          ]
+        },
+        "clientName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "companyName": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "phone": {
+          "type": "string",
+          "maxLength": 60
+        },
+        "email": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "source": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "assignedAgent": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "department": {
+          "type": "string",
+          "enum": ["Reservations", "Sales"]
+        },
+        "arrivalDate": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "departureDate": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "nights": {
+          "type": "number"
+        },
+        "roomsCount": {
+          "type": "number"
+        },
+        "roomNights": {
+          "type": "number"
+        },
+        "roomTypeOrHall": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "packageName": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "baseRatePerNight": {
+          "type": "number"
+        },
+        "mealsAmount": {
+          "type": "number"
+        },
+        "extrasAmount": {
+          "type": "number"
+        },
+        "discountAmount": {
+          "type": "number"
+        },
+        "applyMunicipalityTax": {
+          "type": "boolean"
+        },
+        "subtotalBeforeTax": {
+          "type": "number"
+        },
+        "vatAmount": {
+          "type": "number"
+        },
+        "municipalityAmount": {
+          "type": "number"
+        },
+        "totalAmount": {
+          "type": "number"
+        },
+        "adr": {
+          "type": "number"
+        },
+        "payOnArrival": {
+          "type": "boolean"
+        },
+        "operaConfirmationNo": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "nextFollowUpDate": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "notes": {
+          "type": "string",
+          "maxLength": 2000
+        },
+        "transferInfo": {
+          "type": "object"
+        },
+        "followUps": {
+          "type": "array"
+        },
+        "dismissedAlert": {
+          "type": "boolean"
+        },
+        "deleted": {
+          "type": "boolean"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "ownerId",
+        "category",
+        "status",
+        "clientName",
+        "companyName",
+        "phone",
+        "email",
+        "source",
+        "assignedAgent",
+        "department",
+        "arrivalDate",
+        "departureDate",
+        "nights",
+        "roomsCount",
+        "roomNights",
+        "roomTypeOrHall",
+        "packageName",
+        "baseRatePerNight",
+        "mealsAmount",
+        "extrasAmount",
+        "discountAmount",
+        "applyMunicipalityTax",
+        "subtotalBeforeTax",
+        "vatAmount",
+        "municipalityAmount",
+        "totalAmount",
+        "adr",
+        "payOnArrival",
+        "operaConfirmationNo",
+        "nextFollowUpDate",
+        "notes",
+        "followUps",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "PmFolio": {
+      "title": "PmFolio",
+      "description": "Posting Master electronic folio tracking corporate and group balances.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "pmNumber": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "accountName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "department": {
+          "type": "string",
+          "enum": ["Reservations", "Sales"]
+        },
+        "amount": {
+          "type": "number"
+        },
+        "status": {
+          "type": "string",
+          "enum": ["Open", "Paid", "Closed"]
+        },
+        "dueDate": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "notes": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "closedAt": {
+          "type": "string",
+          "maxLength": 60
+        },
+        "dismissedAlert": {
+          "type": "boolean"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "ownerId",
+        "pmNumber",
+        "accountName",
+        "department",
+        "amount",
+        "status",
+        "dueDate",
+        "notes",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "CalendarTask": {
+      "title": "CalendarTask",
+      "description": "Daily operational task or supervisor alert tied to a calendar date.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        },
+        "date": {
+          "type": "string",
+          "maxLength": 20,
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "time": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "kind": {
+          "type": "string",
+          "enum": ["task", "alert", "supervisor_alert"]
+        },
+        "assignedTo": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "createdBy": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "priority": {
+          "type": "string",
+          "enum": ["urgent", "normal"]
+        },
+        "notes": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "completed": {
+          "type": "boolean"
+        },
+        "dismissed": {
+          "type": "boolean"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "ownerId",
+        "title",
+        "date",
+        "kind",
+        "assignedTo",
+        "createdBy",
+        "priority",
+        "completed",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "OperaReport": {
+      "title": "OperaReport",
+      "description": "Parsed OPERA report snapshot (matrix, honeymoonMatrix, journal, cancelled, comprehensive).",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "reportType": {
+          "type": "string",
+          "enum": ["matrix", "honeymoonMatrix", "journal", "cancelled", "comprehensive"]
+        },
+        "data": {
+          "type": "object",
+          "description": "Structured report data payload."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["ownerId", "reportType", "data", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private user profiles isolated to the owner or admin."
+    },
+    "/admins/{adminId}": {
+      "schema": { "$ref": "#/entities/AdminMarker" },
+      "description": "Admin role registry readable only by admins."
+    },
+    "/workspaces/{workspaceId}": {
+      "schema": { "$ref": "#/entities/Workspace" },
+      "description": "Commercial operations workspace metadata and initialization sentinel."
+    },
+    "/workspaces/{workspaceId}/members/{memberId}": {
+      "schema": { "$ref": "#/entities/WorkspaceMember" },
+      "description": "Workspace member roles for multi-user access control."
+    },
+    "/workspaces/{workspaceId}/config/{configId}": {
+      "schema": { "$ref": "#/entities/WorkspaceConfig" },
+      "description": "Workspace settings and alert preferences."
+    },
+    "/workspaces/{workspaceId}/opportunities/{opportunityId}": {
+      "schema": { "$ref": "#/entities/Opportunity" },
+      "description": "Sales and reservations commercial opportunities."
+    },
+    "/workspaces/{workspaceId}/pmFolios/{folioId}": {
+      "schema": { "$ref": "#/entities/PmFolio" },
+      "description": "Posting Master folios and balances."
+    },
+    "/workspaces/{workspaceId}/calendarTasks/{taskId}": {
+      "schema": { "$ref": "#/entities/CalendarTask" },
+      "description": "Calendar tasks and supervisor alerts."
+    },
+    "/workspaces/{workspaceId}/reports/{reportId}": {
+      "schema": { "$ref": "#/entities/OperaReport" },
+      "description": "OPERA parsed matrix, journal, cancelled, and comprehensive reports."
+    }
+  }
+}

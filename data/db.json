@@ -1,0 +1,763 @@
+{
+  "settings": {
+    "referenceDate": "2026-12-08",
+    "vatRate": 15,
+    "municipalityRate": 2.5,
+    "applyMunicipalityOnMeetings": false,
+    "applyMunicipalityOnExtras": false,
+    "reservationsStaff": [
+      "أحمد الحارثي",
+      "سارة القحطاني",
+      "فهد العتيبي",
+      "نورة السبيعي"
+    ],
+    "salesStaff": [
+      "خالد المنصور",
+      "ريم الزهراني",
+      "طارق الغامدي",
+      "ليلى الشهري"
+    ],
+    "roomTypes": [
+      "King Classic Room",
+      "Twin Deluxe Mountain View",
+      "King Junior Suite",
+      "Executive Suite",
+      "Royal Villa Suite"
+    ],
+    "meetingHalls": [
+      "قاعة الطائف الكبرى (Al Taif Ballroom)",
+      "قاعة الهدا للاجتماعات",
+      "قاعة الشفا التنفيذية",
+      "مجلس كبار الشخصيات"
+    ],
+    "packages": [
+      "Best Flexible Rate",
+      "Stay and Dine",
+      "IDOTHHNM - Honeymoon Package",
+      "Tow nights Honeymoon Offer",
+      "Corporate Negotiated Rate",
+      "Meeting Full-Day Package"
+    ],
+    "bookingSources": [
+      "اتصال هاتفي مباشر",
+      "البريد الإلكتروني",
+      "شركات ومؤسسات",
+      "حجز فوري (Walk-In)",
+      "IHG / الموقع الرسمي",
+      "وكالات السفر والسياحة"
+    ],
+    "honeymoonKeywords": [
+      "IDOTHHNM",
+      "Honeymoon Package",
+      "Tow nights",
+      "Honeymoon"
+    ],
+    "statusLabels": {
+      "Pending": {
+        "ar": "قيد الانتظار",
+        "en": "Pending"
+      },
+      "Quoted": {
+        "ar": "تم التسعير",
+        "en": "Quoted"
+      },
+      "Follow-Up Needed": {
+        "ar": "يتطلب متابعة",
+        "en": "Follow-Up Needed"
+      },
+      "Sent to Sales": {
+        "ar": "محوّل للمبيعات",
+        "en": "Sent to Sales"
+      },
+      "Awaiting Arrival": {
+        "ar": "بانتظار الوصول",
+        "en": "Awaiting Arrival"
+      },
+      "Confirmed": {
+        "ar": "مؤكد (OPERA)",
+        "en": "Confirmed"
+      },
+      "Lost": {
+        "ar": "فرصة ضائعة",
+        "en": "Lost"
+      },
+      "Cancelled": {
+        "ar": "ملغي",
+        "en": "Cancelled"
+      }
+    },
+    "hotelProfile": {
+      "agentName": "انتركونتيننتال الطائف",
+      "greetingMessage": "لنُنجز حجوزات ومبيعات انتركونتيننتال الطائف بدقة وتنسيق.",
+      "dailyTarget": 45000,
+      "shiftEndTime": "17:00"
+    }
+  },
+  "opportunities": [
+    {
+      "id": "ICT-1001",
+      "category": "Suites",
+      "status": "Confirmed",
+      "clientName": "سمو الأمير سلطان بن فهد",
+      "companyName": "مكتب خاص",
+      "phone": "0554128901",
+      "email": "office@example-taif.sa",
+      "source": "اتصال هاتفي مباشر",
+      "assignedAgent": "أحمد الحارثي",
+      "department": "Reservations",
+      "arrivalDate": "2026-12-08",
+      "departureDate": "2026-12-11",
+      "nights": 3,
+      "roomsCount": 1,
+      "roomTypeOrHall": "Royal Villa Suite",
+      "packageName": "Stay and Dine",
+      "baseRatePerNight": 3200,
+      "mealsAmount": 900,
+      "extrasAmount": 450,
+      "discountAmount": 0,
+      "applyMunicipalityTax": true,
+      "payOnArrival": false,
+      "operaConfirmationNo": "48291045",
+      "nextFollowUpDate": "2026-12-08",
+      "notes": "تجهيز ضيافة التمر والورد الطائفي عند الوصول",
+      "followUps": [
+        {
+          "id": "fu-1",
+          "date": "2026-12-07",
+          "channel": "Phone",
+          "outcome": "تم التأكيد وإصدار رقم OPERA",
+          "notes": "تأكيد وصول الوفد الساعة 3 عصراً",
+          "nextAction": "تسليم المفتاح لخدمة كبار الشخصيات",
+          "agentName": "أحمد الحارثي"
+        }
+      ],
+      "createdAt": "2026-12-06T10:15:00+03:00",
+      "updatedAt": "2026-12-07T14:20:00+03:00",
+      "roomNights": 3,
+      "subtotalBeforeTax": 10950,
+      "vatAmount": 1678.5,
+      "municipalityAmount": 240,
+      "totalAmount": 12868.5,
+      "adr": 3650
+    },
+    {
+      "id": "ICT-1002",
+      "category": "Meetings & Events",
+      "status": "Sent to Sales",
+      "clientName": "م. عبدالرحمن الدوسري",
+      "companyName": "شركة المدار الصحية",
+      "phone": "0567710922",
+      "email": "events@almadar.sa",
+      "source": "شركات ومؤسسات",
+      "assignedAgent": "سارة القحطاني",
+      "department": "Reservations",
+      "arrivalDate": "2026-12-12",
+      "departureDate": "2026-12-14",
+      "nights": 2,
+      "roomsCount": 1,
+      "roomTypeOrHall": "قاعة الطائف الكبرى (Al Taif Ballroom)",
+      "packageName": "Meeting Full-Day Package",
+      "baseRatePerNight": 9500,
+      "mealsAmount": 4200,
+      "extrasAmount": 1500,
+      "discountAmount": 1000,
+      "applyMunicipalityTax": false,
+      "payOnArrival": false,
+      "operaConfirmationNo": "",
+      "nextFollowUpDate": "2026-12-08",
+      "notes": "ملتقى طبي لـ 120 طبيباً مع استراحتي قهوة وغداء بوفيه",
+      "transferInfo": {
+        "sentBy": "سارة القحطاني",
+        "fromDepartment": "Reservations",
+        "targetDepartment": "Sales",
+        "notes": "طلب باقة شركات متكاملة تشمل 15 غرفة إضافية — يرجى التواصل اليوم",
+        "sentAt": "2026-12-08T09:10:00+03:00",
+        "salesAccepted": false
+      },
+      "followUps": [],
+      "createdAt": "2026-12-08T09:05:00+03:00",
+      "updatedAt": "2026-12-08T09:10:00+03:00",
+      "roomNights": 2,
+      "subtotalBeforeTax": 23700,
+      "vatAmount": 3555,
+      "municipalityAmount": 0,
+      "totalAmount": 27255,
+      "adr": 11850
+    },
+    {
+      "id": "ICT-1003",
+      "category": "Packages / Groups",
+      "status": "Follow-Up Needed",
+      "clientName": "نورة عبدالله السبيعي",
+      "companyName": "حفل عائلي خاص",
+      "phone": "0508843210",
+      "email": "noura.s@example.sa",
+      "source": "اتصال هاتفي مباشر",
+      "assignedAgent": "فهد العتيبي",
+      "department": "Reservations",
+      "arrivalDate": "2026-12-10",
+      "departureDate": "2026-12-12",
+      "nights": 2,
+      "roomsCount": 4,
+      "roomTypeOrHall": "Twin Deluxe Mountain View",
+      "packageName": "IDOTHHNM - Honeymoon Package",
+      "baseRatePerNight": 980,
+      "mealsAmount": 800,
+      "extrasAmount": 350,
+      "discountAmount": 200,
+      "applyMunicipalityTax": true,
+      "payOnArrival": true,
+      "operaConfirmationNo": "",
+      "nextFollowUpDate": "2026-12-07",
+      "notes": "تنتظر تأكيد عدد الأطفال وإرسال رابط السداد المبدئي",
+      "followUps": [
+        {
+          "id": "fu-2",
+          "date": "2026-12-06",
+          "channel": "WhatsApp",
+          "outcome": "تم إرسال التسعيرة المبدئية",
+          "notes": "طلبت مراجعة الأسرة والموافقة المسائية",
+          "nextAction": "متابعة هاتفية لتثبيت الحجز",
+          "nextFollowUpDate": "2026-12-07",
+          "agentName": "فهد العتيبي"
+        }
+      ],
+      "createdAt": "2026-12-06T12:00:00+03:00",
+      "updatedAt": "2026-12-06T18:30:00+03:00",
+      "roomNights": 8,
+      "subtotalBeforeTax": 8790,
+      "vatAmount": 1347.15,
+      "municipalityAmount": 191,
+      "totalAmount": 10328.15,
+      "adr": 1098.75
+    },
+    {
+      "id": "ICT-1004",
+      "category": "Rooms",
+      "status": "Awaiting Arrival",
+      "clientName": "خالد محمد الدوسري",
+      "companyName": "هيئة تطوير الطائف",
+      "phone": "0543301875",
+      "email": "k.dosari@taifdev.sa",
+      "source": "شركات ومؤسسات",
+      "assignedAgent": "نورة السبيعي",
+      "department": "Reservations",
+      "arrivalDate": "2026-12-08",
+      "departureDate": "2026-12-10",
+      "nights": 2,
+      "roomsCount": 2,
+      "roomTypeOrHall": "King Classic Room",
+      "packageName": "Corporate Negotiated Rate",
+      "baseRatePerNight": 750,
+      "mealsAmount": 0,
+      "extrasAmount": 0,
+      "discountAmount": 0,
+      "applyMunicipalityTax": true,
+      "payOnArrival": false,
+      "operaConfirmationNo": "48293310",
+      "nextFollowUpDate": "2026-12-08",
+      "notes": "وصول مسائي الساعة 18:00 · حساب شركة مفوتر على PM-8841",
+      "followUps": [],
+      "createdAt": "2026-12-05T11:20:00+03:00",
+      "updatedAt": "2026-12-07T16:00:00+03:00",
+      "roomNights": 4,
+      "subtotalBeforeTax": 3000,
+      "vatAmount": 461.25,
+      "municipalityAmount": 75,
+      "totalAmount": 3536.25,
+      "adr": 750
+    },
+    {
+      "id": "ICT-1005",
+      "category": "Meetings & Events",
+      "status": "Sent to Sales",
+      "clientName": "أ. ماجد الشريف",
+      "companyName": "جامعة الطائف - عمادة البحث",
+      "phone": "0551190432",
+      "email": "research@tu.example.sa",
+      "source": "البريد الإلكتروني",
+      "assignedAgent": "خالد المنصور",
+      "department": "Sales",
+      "arrivalDate": "2026-12-15",
+      "departureDate": "2026-12-16",
+      "nights": 1,
+      "roomsCount": 1,
+      "roomTypeOrHall": "قاعة الهدا للاجتماعات",
+      "packageName": "Meeting Full-Day Package",
+      "baseRatePerNight": 6500,
+      "mealsAmount": 2800,
+      "extrasAmount": 600,
+      "discountAmount": 400,
+      "applyMunicipalityTax": false,
+      "payOnArrival": false,
+      "operaConfirmationNo": "",
+      "nextFollowUpDate": "2026-12-08",
+      "notes": "ورشة عمل قيادية بمشاركة 45 باحثاً",
+      "transferInfo": {
+        "sentBy": "أحمد الحارثي",
+        "fromDepartment": "Reservations",
+        "targetDepartment": "Sales",
+        "notes": "تحويل لتوقيع خطاب التعميد الحكومي",
+        "sentAt": "2026-12-07T13:15:00+03:00",
+        "salesAccepted": true,
+        "acceptedBy": "خالد المنصور",
+        "acceptedAt": "2026-12-07T13:42:00+03:00"
+      },
+      "followUps": [],
+      "createdAt": "2026-12-07T13:00:00+03:00",
+      "updatedAt": "2026-12-07T13:42:00+03:00",
+      "roomNights": 1,
+      "subtotalBeforeTax": 9500,
+      "vatAmount": 1425,
+      "municipalityAmount": 0,
+      "totalAmount": 10925,
+      "adr": 9500
+    },
+    {
+      "id": "ICT-1006",
+      "category": "Suites",
+      "status": "Quoted",
+      "clientName": "فيصل ناصر العتيبي",
+      "companyName": "ضيف فردي",
+      "phone": "0531094488",
+      "email": "faisal.otaibi@example.com",
+      "source": "IHG / الموقع الرسمي",
+      "assignedAgent": "ريم الزهراني",
+      "department": "Sales",
+      "arrivalDate": "2026-12-18",
+      "departureDate": "2026-12-21",
+      "nights": 3,
+      "roomsCount": 1,
+      "roomTypeOrHall": "Executive Suite",
+      "packageName": "Tow nights Honeymoon Offer",
+      "baseRatePerNight": 1650,
+      "mealsAmount": 600,
+      "extrasAmount": 300,
+      "discountAmount": 250,
+      "applyMunicipalityTax": true,
+      "payOnArrival": true,
+      "operaConfirmationNo": "",
+      "nextFollowUpDate": "2026-12-09",
+      "notes": "عرض باقة شهر العسل مع ترقية جناح تنفيذي",
+      "followUps": [],
+      "createdAt": "2026-12-07T15:10:00+03:00",
+      "updatedAt": "2026-12-07T15:10:00+03:00",
+      "roomNights": 3,
+      "subtotalBeforeTax": 5600,
+      "vatAmount": 857.63,
+      "municipalityAmount": 117.5,
+      "totalAmount": 6575.13,
+      "adr": 1866.67
+    }
+  ],
+  "pmFolios": [
+    {
+      "id": "pm-1",
+      "pmNumber": "PM-8841",
+      "accountName": "هيئة تطوير الطائف - وفد التخطيط",
+      "department": "Reservations",
+      "amount": 14250,
+      "status": "Open",
+      "dueDate": "2026-12-08",
+      "notes": "تسكين غرف + فطور عمل، بانتظار إغلاق الفاتورة المجمعة"
+    },
+    {
+      "id": "pm-2",
+      "pmNumber": "PM-8819",
+      "accountName": "مجموعة النخبة للمؤتمرات",
+      "department": "Sales",
+      "amount": 22800,
+      "status": "Open",
+      "dueDate": "2026-12-06",
+      "notes": "رصيد متبقي لقاعة الطائف الكبرى وضيافة الغداء"
+    },
+    {
+      "id": "pm-3",
+      "pmNumber": "PM-8850",
+      "accountName": "شركة الاتصالات - ورشة الشفا",
+      "department": "Sales",
+      "amount": 9800,
+      "status": "Paid",
+      "dueDate": "2026-12-10",
+      "notes": "تم استلام التحويل البنكي وجاري المطابقة"
+    },
+    {
+      "id": "pm-4",
+      "pmNumber": "PM-8790",
+      "accountName": "حجز مجموعة سياحية - رحلات الهدا",
+      "department": "Reservations",
+      "amount": 11400,
+      "status": "Closed",
+      "dueDate": "2026-12-04",
+      "notes": "أُغلق بالكامل مع رقم تسوية OPERA",
+      "closedAt": "2026-12-04T19:00:00+03:00"
+    }
+  ],
+  "calendarTasks": [
+    {
+      "id": "ct-1",
+      "title": "تأكيد تجهيز ضيافة الورد الطائفي لجناح الرويال فيلا",
+      "date": "2026-12-08",
+      "time": "13:30",
+      "kind": "task",
+      "assignedTo": "أحمد الحارثي",
+      "createdBy": "أحمد الحارثي",
+      "priority": "normal",
+      "notes": "التنسيق مع خدمة الغرف قبل وصول الوفد الساعة 3 عصراً",
+      "completed": false,
+      "dismissed": false,
+      "createdAt": "2026-12-07T16:00:00+03:00"
+    },
+    {
+      "id": "ct-2",
+      "title": "تنبيه: إغلاق ومطابقة فواتير PM المستحقة اليوم",
+      "date": "2026-12-08",
+      "time": "16:00",
+      "kind": "alert",
+      "assignedTo": "نورة السبيعي",
+      "createdBy": "النظام",
+      "priority": "urgent",
+      "notes": "متابعة تحصيل PM-8841 قبل انتهاء المناوبة المسائية",
+      "completed": false,
+      "dismissed": false,
+      "createdAt": "2026-12-08T08:00:00+03:00"
+    },
+    {
+      "id": "ct-3",
+      "title": "توجيه المشرف: استلام طلب شركة المدار وإرسال عرض القاعات المحدّث",
+      "date": "2026-12-08",
+      "time": "11:00",
+      "kind": "supervisor_alert",
+      "assignedTo": "خالد المنصور",
+      "createdBy": "مشرف العمليات التجارية",
+      "priority": "urgent",
+      "notes": "يرجى التواصل مع م. عبدالرحمن الدوسري وتثبيت باقة الغرف الإضافية اليوم",
+      "completed": false,
+      "dismissed": false,
+      "createdAt": "2026-12-08T09:15:00+03:00"
+    },
+    {
+      "id": "ct-4",
+      "title": "متابعة تأكيد حجز العائلة وإصدار رقم OPERA قبل الوصول",
+      "date": "2026-12-10",
+      "time": "12:00",
+      "kind": "supervisor_alert",
+      "assignedTo": "فهد العتيبي",
+      "createdBy": "مشرف الحجوزات",
+      "priority": "normal",
+      "notes": "الحجز رقم ICT-1003 وصول يوم 10 ديسمبر",
+      "completed": false,
+      "dismissed": false,
+      "createdAt": "2026-12-08T09:30:00+03:00"
+    }
+  ],
+  "matrixReport": {
+    "fileName": "OPERA_Revenue_Matrix_2026_12.pdf",
+    "uploadedAt": "2026-12-08T08:30:00+03:00",
+    "totalNights": 48,
+    "totalRevenue": 46820,
+    "adr": 975.42,
+    "marketSegments": [
+      {
+        "segment": "Individual / Leisure",
+        "nights": 22,
+        "revenue": 21450,
+        "adr": 975
+      },
+      {
+        "segment": "Corporate Negotiated",
+        "nights": 16,
+        "revenue": 13920,
+        "adr": 870
+      },
+      {
+        "segment": "Packages & Honeymoon",
+        "nights": 10,
+        "revenue": 11450,
+        "adr": 1145
+      }
+    ],
+    "rows": [
+      {
+        "id": "mx-1",
+        "rateCode": "IDOTHHNM",
+        "arrival": "2026-12-03",
+        "departure": "2026-12-05",
+        "fullName": "Alharbi, Tariq",
+        "roomCategoryLabel": "King Junior Suite",
+        "nights": 2,
+        "revenue": 2680,
+        "adr": 1340
+      },
+      {
+        "id": "mx-2",
+        "rateCode": "Tow nights",
+        "arrival": "2026-12-05",
+        "departure": "2026-12-07",
+        "fullName": "Alzahrani, Saad",
+        "roomCategoryLabel": "Executive Suite",
+        "nights": 2,
+        "revenue": 2950,
+        "adr": 1475
+      },
+      {
+        "id": "mx-3",
+        "rateCode": "Stay and Dine",
+        "arrival": "2026-12-04",
+        "departure": "2026-12-07",
+        "fullName": "Alqurashi, Maha",
+        "roomCategoryLabel": "Twin Deluxe Mountain",
+        "nights": 3,
+        "revenue": 2820,
+        "adr": 940
+      },
+      {
+        "id": "mx-4",
+        "rateCode": "Stay and Dine",
+        "arrival": "2026-12-06",
+        "departure": "2026-12-08",
+        "fullName": "Almaliki, Omar",
+        "roomCategoryLabel": "King Classic Room",
+        "nights": 2,
+        "revenue": 1780,
+        "adr": 890
+      },
+      {
+        "id": "mx-5",
+        "rateCode": "CORP01",
+        "arrival": "2026-12-02",
+        "departure": "2026-12-06",
+        "fullName": "Alghamdi, Nasser",
+        "roomCategoryLabel": "King Classic Room",
+        "nights": 4,
+        "revenue": 3480,
+        "adr": 870
+      }
+    ]
+  },
+  "honeymoonMatrixReport": null,
+  "journalReport": {
+    "fileName": "OPERA_Journal_By_TrnCode_2026_12.pdf",
+    "uploadedAt": "2026-12-08T08:35:00+03:00",
+    "entries": [
+      {
+        "id": "jr-1",
+        "date": "07-12-26",
+        "time": "06:15",
+        "roomNo": "312",
+        "name": "Alharbi, Tariq",
+        "trnCode": "2008",
+        "description": "Package Breakfast - Adults",
+        "curr": "SAR",
+        "debit": 240,
+        "credit": 0,
+        "netAmount": 240,
+        "cashId": "NIGHT",
+        "userName": "OPERA_NA",
+        "note": "[NA Pkgs: Stay & Dine Breakfast]",
+        "category": "Room Package"
+      },
+      {
+        "id": "jr-2",
+        "date": "07-12-26",
+        "time": "21:10",
+        "roomNo": "312",
+        "name": "Alharbi, Tariq",
+        "trnCode": "2068",
+        "description": "Package Dinner Buffet",
+        "curr": "SAR",
+        "debit": 420,
+        "credit": 0,
+        "netAmount": 420,
+        "cashId": "POS02",
+        "userName": "F_ALOTAIBI",
+        "note": "[NA Pkgs: Dinner Inclusion]",
+        "category": "Room Package"
+      },
+      {
+        "id": "jr-3",
+        "date": "07-12-26",
+        "time": "15:40",
+        "roomNo": "405",
+        "name": "Alzahrani, Saad",
+        "trnCode": "1014",
+        "description": "Upsell Executive Suite",
+        "curr": "SAR",
+        "debit": 650,
+        "credit": 0,
+        "netAmount": 650,
+        "cashId": "FD01",
+        "userName": "A_ALHARTHI",
+        "note": "Suite Upgrade 2 Nights",
+        "category": "Upselling"
+      },
+      {
+        "id": "jr-4",
+        "date": "07-12-26",
+        "time": "16:20",
+        "roomNo": "218",
+        "name": "Almaliki, Omar",
+        "trnCode": "1055",
+        "description": "Extra Bed Charge",
+        "curr": "SAR",
+        "debit": 175,
+        "credit": 0,
+        "netAmount": 175,
+        "cashId": "FD02",
+        "userName": "S_ALQAHTANI",
+        "note": "Added upon check-in",
+        "category": "Upselling"
+      },
+      {
+        "id": "jr-5",
+        "date": "07-12-26",
+        "time": "18:05",
+        "roomNo": "218",
+        "name": "Almaliki, Omar",
+        "trnCode": "2038",
+        "description": "Package Lunch Adjustment",
+        "curr": "SAR",
+        "debit": 0,
+        "credit": 381.75,
+        "netAmount": -381.75,
+        "cashId": "FD02",
+        "userName": "S_ALQAHTANI",
+        "note": "[NA Pkgs: Reversal credit]",
+        "category": "Room Package"
+      },
+      {
+        "id": "jr-6",
+        "date": "07-12-26",
+        "time": "23:55",
+        "roomNo": "109",
+        "name": "Alghamdi, Nasser",
+        "trnCode": "2008",
+        "description": "Package Breakfast - Comp",
+        "curr": "SAR",
+        "debit": 0,
+        "credit": 0,
+        "netAmount": 0,
+        "cashId": "NIGHT",
+        "userName": "OPERA_NA",
+        "note": "[NA Pkgs: Zero-balance comp posting]",
+        "category": "Room Package"
+      }
+    ],
+    "roomPackageTotal": 278.25,
+    "upsellingTotal": 825,
+    "grandNetTotal": 1103.25
+  },
+  "cancelledReport": {
+    "fileName": "OPERA_Cancelled_Reservations_2026_12.pdf",
+    "uploadedAt": "2026-12-08T08:40:00+03:00",
+    "grandTotalNights": 5,
+    "grandTotalLoss": 4650,
+    "rows": [
+      {
+        "id": "cn-1",
+        "confirmationNo": "48270112",
+        "guestName": "Almansoor, Rami",
+        "rateCode": "IDOTBFR",
+        "arrival": "2026-12-05",
+        "departure": "2026-12-07",
+        "nights": 2,
+        "cancellationReason": "تغيير خطط السفر",
+        "revenueLoss": 1780
+      },
+      {
+        "id": "cn-2",
+        "confirmationNo": "48275590",
+        "guestName": "Alshehri, Bandr",
+        "rateCode": "Stay and Dine",
+        "arrival": "2026-12-06",
+        "departure": "2026-12-09",
+        "nights": 3,
+        "cancellationReason": "تأجيل اجتماع العمل في الطائف",
+        "revenueLoss": 2870
+      }
+    ]
+  },
+  "comprehensiveReport": {
+    "lastSyncedAt": "2026-12-08T08:45:00+03:00",
+    "upsellingPackages": [
+      {
+        "id": "up-1",
+        "productDesc": "Package Breakfast & Dinner (2008/2068)",
+        "guestName": "Alharbi, Tariq",
+        "adults": 2,
+        "arrival": "2026-12-07",
+        "nights": 2,
+        "amount": 660,
+        "packageTag": "US B/FAST"
+      },
+      {
+        "id": "up-2",
+        "productDesc": "Extra Bed Charge (1055)",
+        "guestName": "Almaliki, Omar",
+        "adults": 1,
+        "arrival": "2026-12-07",
+        "nights": 1,
+        "amount": 175,
+        "packageTag": "Extra Bed"
+      }
+    ],
+    "upsellExecutiveSuite": [
+      {
+        "id": "ues-1",
+        "productDesc": "Upsell Executive Suite (1014)",
+        "arrival": "2026-12-07",
+        "departure": "2026-12-09",
+        "quantity": 2,
+        "amount": 650
+      }
+    ],
+    "stayAndDine": [
+      {
+        "id": "sd-1",
+        "rateCode": "Stay and Dine",
+        "arrival": "2026-12-04",
+        "departure": "2026-12-07",
+        "fullName": "Alqurashi, Maha",
+        "roomCategoryLabel": "Twin Deluxe Mountain",
+        "nights": 3,
+        "amount": 2820
+      },
+      {
+        "id": "sd-2",
+        "rateCode": "Stay and Dine",
+        "arrival": "2026-12-06",
+        "departure": "2026-12-08",
+        "fullName": "Almaliki, Omar",
+        "roomCategoryLabel": "King Classic Room",
+        "nights": 2,
+        "amount": 1780
+      }
+    ],
+    "honeymoonersOffer": [
+      {
+        "id": "hm-1",
+        "rateCode": "IDOTHHNM",
+        "arrival": "2026-12-03",
+        "departure": "2026-12-05",
+        "fullName": "Alharbi, Tariq",
+        "nights": 2,
+        "amount": 2680
+      },
+      {
+        "id": "hm-2",
+        "rateCode": "Tow nights",
+        "arrival": "2026-12-05",
+        "departure": "2026-12-07",
+        "fullName": "Alzahrani, Saad",
+        "nights": 2,
+        "amount": 2950
+      }
+    ],
+    "reservationCancellations": {
+      "totalNights": 5,
+      "revenueLoss": 4650,
+      "note": "Grand Total documented from Cancelled Reservations report"
+    }
+  },
+  "dismissedAlertIds": []
+}

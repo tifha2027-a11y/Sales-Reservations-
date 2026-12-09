@@ -1,0 +1,8 @@
+{
+  "name": " المساعد الشخصي - الحجوزات والمبيعات",
+  "description": "لوحة عمل يومية ذكية لإدارة الحجوزات والمبيعات ومتابعة العملاء",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
